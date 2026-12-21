@@ -1,0 +1,14 @@
+# Build outputs & signing credentials
+build/
+.reference/
+libs/
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+local.properties
+
+# OS / editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">导航键动作</string>
+    <string name="xposed_desc">One UI 三大金刚键（返回/主页/任务）长按触发强杀前台、一键清后台、启动应用等极简快捷动作（0 后台常驻）</string>
+</resources>
